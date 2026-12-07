@@ -8,8 +8,6 @@ source("01-daten/kenngroessen.R")
 {{< include /_bcd-setup.qmd >}}
 :::
 
-# Kenngrößen und Beschreibung von Verteilungen
-
 ## Lagemaße
 
 Ein Lagemaß ist eine Zahl, die etwas darüber aussagt, wo das Zentrum einer Verteilung auf der Zahlengeraden liegt. Es gibt verschiedene Lagemaße. Welches von diesen Maßen in einem konkreten Fall sinnvoll anzuwenden ist, hängt vom Kontext und dem Skalenniveau ab.

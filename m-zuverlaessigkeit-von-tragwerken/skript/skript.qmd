@@ -3,8 +3,6 @@
 source(rprojroot::has_file("_bcd-setup.R")$find_file("_bcd-setup.R"))
 ```
 
-# Zuverlässigkeit von Tragwerken
-
 ::: {.callout-warning}
 ## Entwurf
 Dieses Kapitel wurde automatisch aus dem alten LaTeX-Skript übertragen und ist noch nicht durchgesehen.

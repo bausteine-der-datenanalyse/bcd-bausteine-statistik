@@ -4,8 +4,6 @@ source(rprojroot::has_file("_bcd-setup.R")$find_file("_bcd-setup.R"))
 source("01-daten/statistische-daten.R")
 ```
 
-# Statistische Daten
-
 ## Datenquellen
 
 Grundlage jeder statistischen Untersuchung sind Daten, die auf unterschiedliche Weise gesammelt oder gewonnen werden können. Zum Beispiel durch Umfragen (Wen würden Sie wählen, wenn am Sonntag Bundestagswahl wäre?), Zählungen (Wie viele Menschen steigen in einem bestimmten Zeitraum an der Haltestelle Lennershof aus der U35?), Messungen (Lufttemperatur und Luftdruck zu bestimmten Zeitpunkten), Versuchsreihen (Wie hoch ist die Bruchfestigkeit von Betonwürfeln?) oder durch Auswertungen protokollierter Daten (Suchwörter auf Google).

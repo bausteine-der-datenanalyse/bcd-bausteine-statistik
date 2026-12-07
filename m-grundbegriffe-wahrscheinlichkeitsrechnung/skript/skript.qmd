@@ -1,5 +1,3 @@
-# Grundbegriffe der Wahrscheinlichkeitsrechnung
-
 ::: {.callout-warning}
 ## Entwurf
 Dieses Kapitel wurde automatisch aus dem alten LaTeX-Skript übertragen und ist noch nicht durchgesehen.

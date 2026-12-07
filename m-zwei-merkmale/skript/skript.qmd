@@ -4,8 +4,6 @@ source(rprojroot::has_file("_bcd-setup.R")$find_file("_bcd-setup.R"))
 source("01-daten/zwei-merkmale.R")
 ```
 
-# Untersuchung von zwei Merkmalen
-
 Eine wichtige Anwendung statistischer Methoden besteht darin zu untersuchen, wie zwei Merkmale zusammenhängen. Zum Beispiel kann man sich fragen:
 
 - Jedes Jahr geben Expert:innen eine Prognose über das erwartete Wirtschaftswachstum im kommenden Jahr ab. Wie gut passen Prognose und Wirklichkeit zusammen?

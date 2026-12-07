@@ -9,8 +9,6 @@ source("01-daten/dichtekurven-und-normalverteilung.R")
 {{< include /_bcd-setup.qmd >}}
 :::
 
-# Dichtekurven und Normalverteilung
-
 ## Dichtekurven
 
 Dichtekurven sind eine Alternative zu Histogrammen für die Darstellung einzelner Merkmale. Die Grundidee soll am Beispiel einer Geschwindigkeitsmessung erläutert werden.

@@ -4,8 +4,6 @@ source(rprojroot::has_file("_bcd-setup.R")$find_file("_bcd-setup.R"))
 source("01-daten/zufallsvariablen.R")
 ```
 
-# Zufallsvariablen
-
 ::: {.callout-warning}
 ## Entwurf
 Dieses Kapitel wurde automatisch aus dem alten LaTeX-Skript übertragen und ist noch nicht durchgesehen.

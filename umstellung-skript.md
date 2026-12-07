@@ -26,8 +26,7 @@ Alle neuen Module liegen in `bausteine/bcd-bausteine-statistik`. Offene Punkte s
 - **Vereinslogos** (Kapitel 6) durch ausgeschriebene Vereinsnamen ersetzt (Logos in Formeln nicht möglich,
   rechtlich heikel).
 - **Bilder** als SVG (aus den `-eps-converted-to.pdf` bzw. PDFs per `pdf2svg`), Fotos als JPG/PNG.
-- **Originale zum Bearbeiten**: Illustrator-EPS und Illustrator-PDFs in `00-bilder/orig/` des jeweiligen Moduls
-  (wird von `collect-content.R` nicht kopiert, da nicht rekursiv).
+- **Originale zum Bearbeiten**: Illustrator-EPS und Illustrator-PDFs in `00-bilder/_orig/` des jeweiligen Moduls, Affinity-Dateien in `skript/_source/` (mit `_` am Anfang, deshalb kopiert loi-moi sie nicht).
 - **R-Grafiken** aus dem vorhandenen Quellcode als Chunks im qmd, Daten/Hilfsfunktionen in `01-daten/<name>.R`.
   Nur kleine Modernisierungen (`|>`, `after_stat()`, `guide = "none"`), Plotgrößen angepasst, Einzelplots
   teils mit patchwork zusammengefasst.
