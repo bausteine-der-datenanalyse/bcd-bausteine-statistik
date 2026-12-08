@@ -5,7 +5,7 @@ Offene Punkte zu den Modulen (Skript, Aufgaben, Folien). Hintergrund und Details
 
 - [ ] Kapitel 1 (`m-statistische-daten`): Aufgabe `aufgaben/10-organisation-von-daten.qmd` nutzt dasselbe Beispiel
   wie Skript und Folien (Länder, Fälle, Bevölkerung, vier Lösungen). Für die Aufgabe ein neues Beispiel nehmen,
-  dazu `01-daten/beispiel-rohdaten.xlsx`, `beispiel-rohdaten-loesung.xlsx`, Kontrollwerte und Lösungsbild
+  dazu `daten/beispiel-rohdaten.xlsx`, `beispiel-rohdaten-loesung.xlsx`, Kontrollwerte und Lösungsbild
   `l-sd-10.jpg` anpassen.
 - [x] Committen in dieser Reihenfolge: zuerst dieses Repo (neue Module, `DESCRIPTION`, `.gitignore`) committen und
   pushen, dann im Hauptrepo den Submodul-Stand zusammen mit `lernpfad/skript/content.yml`,
@@ -37,7 +37,7 @@ Offene Punkte zu den Modulen (Skript, Aufgaben, Folien). Hintergrund und Details
   `m-kenngroessen` (17) und `m-zufallsvariablen` (6). Tabellen in Beispielen haben im PDF keine untere Linie
   (longtable in einer Box), vermutlich auch mit `#exm-`.
 - [ ] Kapitel 1 (`m-statistische-daten`): Tidy-Data-Tabellen wieder mit `gt` statt `tinytable` (Commit `9bd1ca4`
-  zurücknehmen). `tab_tidydata()` in `01-daten/statistische-daten.R` wieder auf `gt(d) |> tab_options(...)`, im
+  zurücknehmen). `tab_tidydata()` in `daten/statistische-daten.R` wieder auf `gt(d) |> tab_options(...)`, im
   Skript (Lösung 4) `group_tt()` wieder durch `tab_spanner()` ersetzen. Wirkt auch auf die Folien. `gt` sieht in den
   Typst-Folien besser aus und ist kleiner (siehe `m-kenngroessen/folien`). Danach Folien rendern und prüfen, ob
   `tab_spanner` in Typst sauber aussieht.
@@ -45,5 +45,5 @@ Offene Punkte zu den Modulen (Skript, Aufgaben, Folien). Hintergrund und Details
   Eigenschaften es hat, wie auf der Folie „Lagemaß: Ein Maß für das Zentrum“ (analog zu den Streuungsmaßen).
 - [ ] Kapitel 4 (`m-dichtekurven-und-normalverteilung`): Grenzübergang zur Dichtekurve zeigen. 10 Millionen Werte
   erzeugen, die etwa wie die Geschwindigkeiten an der Universitätsstraße verteilt sind, und daraus Histogramme
-  mit immer kleineren Klassen zeichnen (Funktion in `01-daten/dichtekurven-und-normalverteilung.R`). In den Folien
+  mit immer kleineren Klassen zeichnen (Funktion in `daten/dichtekurven-und-normalverteilung.R`). In den Folien
   bei „Szenario: Messung genauer und länger“, ggf. auch im Skript nach @exm-geschwindigkeitsmessung.

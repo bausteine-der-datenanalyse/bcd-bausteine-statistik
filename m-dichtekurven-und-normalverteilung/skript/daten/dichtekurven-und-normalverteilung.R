@@ -39,7 +39,7 @@ draw_coordinate_system <- function(
 # -------------------------------------------------------------------------------------------------
 
 d_unistrasse <- read_excel(
-  "01-daten/unistrasse-2017.xlsx",
+  "daten/unistrasse-2017.xlsx",
   sheet = "raw(T)",
   range = "B2:H20712"
 )

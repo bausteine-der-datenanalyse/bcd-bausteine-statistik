@@ -26,8 +26,8 @@ Alle neuen Module liegen in `bausteine/bcd-bausteine-statistik`. Offene Punkte s
 - **Vereinslogos** (Kapitel 6) durch ausgeschriebene Vereinsnamen ersetzt (Logos in Formeln nicht möglich,
   rechtlich heikel).
 - **Bilder** als SVG (aus den `-eps-converted-to.pdf` bzw. PDFs per `pdf2svg`), Fotos als JPG/PNG.
-- **Originale zum Bearbeiten**: Illustrator-EPS und Illustrator-PDFs in `00-bilder/_orig/` des jeweiligen Moduls, Affinity-Dateien in `skript/_source/` (mit `_` am Anfang, deshalb kopiert loi-moi sie nicht).
-- **R-Grafiken** aus dem vorhandenen Quellcode als Chunks im qmd, Daten/Hilfsfunktionen in `01-daten/<name>.R`.
+- **Originale zum Bearbeiten**: Illustrator-EPS und Illustrator-PDFs in `bilder/_orig/` des jeweiligen Moduls, Affinity-Dateien in `skript/_source/` (mit `_` am Anfang, deshalb kopiert loi-moi sie nicht).
+- **R-Grafiken** aus dem vorhandenen Quellcode als Chunks im qmd, Daten/Hilfsfunktionen in `daten/<name>.R`.
   Nur kleine Modernisierungen (`|>`, `after_stat()`, `guide = "none"`), Plotgrößen angepasst, Einzelplots
   teils mit patchwork zusammengefasst.
 - **Typos und Kommas** in allen Kapiteln stillschweigend korrigiert; inhaltliche Korrekturen siehe unten.
@@ -78,8 +78,8 @@ Alle neuen Module liegen in `bausteine/bcd-bausteine-statistik`. Offene Punkte s
 ## Kapitel 10: Zufallsvariablen
 
 - Alle R-Grafiken aus den Skripten in `00-pics-r/R` bzw. `darts.R`. Experiment-Werte identisch mit altem Skript.
-- Hofkirchen-Daten als `01-daten/hofkirchen-6342800.day`: `collect-content.R` überschreibt keine vorhandenen
-  Dateien in `c/01-daten`, und `6342800.day` gibt es schon in `m-statistische-daten`. Inhalt identisch (nur
+- Hofkirchen-Daten als `daten/hofkirchen-6342800.day`: `collect-content.R` überschreibt keine vorhandenen
+  Dateien in `c/daten`, und `6342800.day` gibt es schon in `m-statistische-daten`. Inhalt identisch (nur
   CRLF/LF).
 - Übersicht diskret/stetig (farbige Kästen) als dreispaltige Tabelle `@tbl-zufallsvariablen`. Im PDF eng
   gesetzt.
@@ -113,7 +113,7 @@ Alle neuen Module liegen in `bausteine/bcd-bausteine-statistik`. Offene Punkte s
 - R-Anweisungen (`pnorm`, Monte-Carlo) jetzt ausführbare Chunks mit `echo: true`; Monte-Carlo-Ergebnis ändert sich
   bei jedem Rendern.
 - Dichtekurven Zugstab (Mathematica/Illustrator) als SVG.
-- `a_beton.svg` aus `lernpfad/skript/00-bilder` ins Modul kopiert; Schneefoto in `schneelast.jpg` umbenannt.
+- `a_beton.svg` aus `lernpfad/skript/bilder` ins Modul kopiert; Schneefoto in `schneelast.jpg` umbenannt.
 - Korrekturen: „dass für gegebene Werte“ → „das“; „$(x_1, \dots, x_n) < 0$“ → „$G(x_1, \dots, x_n) < 0$“;
   „Monte-Carlo Methode“ → „Monte-Carlo-Methode“.
 

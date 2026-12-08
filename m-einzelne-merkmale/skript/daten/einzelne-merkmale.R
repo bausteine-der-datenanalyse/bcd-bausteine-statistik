@@ -8,7 +8,7 @@ library(tidyverse)
 
 import_energietrager <- function(range) {
   read_excel(
-    "01-daten/energiedaten-gesamt-xls.xlsx",
+    "daten/energiedaten-gesamt-xls.xlsx",
     sheet = "4",
     range = range
   ) |>
@@ -49,7 +49,7 @@ c_energietraeger <- c(
 # -------------------------------------------------------------------------------------------------
 
 d_klausur <- read_excel(
-  "01-daten/klausur-mathematik.xls"
+  "daten/klausur-mathematik.xls"
 ) |>
   mutate(
     note = round(prozente_g),

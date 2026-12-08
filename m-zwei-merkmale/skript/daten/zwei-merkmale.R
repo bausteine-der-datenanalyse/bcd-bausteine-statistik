@@ -475,10 +475,10 @@ p_regression_lebenserwartung <- function(ncol = 2) {
 
 set.seed(103)
 
-load("01-daten/pisa.Rdata")
-load("01-daten/data-wb.Rdata")
+load("daten/pisa.Rdata")
+load("daten/data-wb.Rdata")
 
-d_wirtschaftswachstum <- read_csv("01-daten/wirtschaftswachstum.csv", col_types = "idd")
+d_wirtschaftswachstum <- read_csv("daten/wirtschaftswachstum.csv", col_types = "idd")
 
 d_wb_latest <- d_wb_latest |> ungroup()
 

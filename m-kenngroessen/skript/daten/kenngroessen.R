@@ -195,7 +195,7 @@ p_lageregeln <- function(d, var) {
 
 # Niederschläge Bochum
 d_ns_bo <- read_delim(
-  "01-daten/produkt_nieder_tag_19310101_20171231_00555.txt",
+  "daten/produkt_nieder_tag_19310101_20171231_00555.txt",
   trim_ws = TRUE,
   delim = ";",
   locale = locale(decimal_mark = ".")
@@ -518,7 +518,7 @@ p_boxplot_taeglich <- function() {
 # Niederschläge Nha Trang
 d_ns_nt_2015_monat <-
   read_excel(
-    "01-daten/E01.08.xlsx",
+    "daten/E01.08.xlsx",
     skip = 3,
     na = c("..", "..."),
     col_names = c("Jahr", "Ort", "1":"12"),

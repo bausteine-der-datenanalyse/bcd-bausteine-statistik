@@ -109,7 +109,7 @@ d_darts_theorie <- tibble(z = w, p = f_darts(w))
 # -------------------------------------------------------------------------------------------------
 
 HQ10 <- 2700
-d_hofkirchen <- read.csv("01-daten/hofkirchen-6342800.day", skip = 40, sep = ";", dec = ".") |>
+d_hofkirchen <- read.csv("daten/hofkirchen-6342800.day", skip = 40, sep = ";", dec = ".") |>
   select(Date = YYYY.MM.DD, Q = Original) |>
   mutate(
     Date = ymd(Date),
